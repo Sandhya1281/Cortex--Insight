@@ -1,0 +1,8 @@
+pandas
+numpy
+Pillow
+tensorflow>=2.20,<2.22
+scikit-learn>=1.7,<1.9
+joblib
+streamlit
+plotly
